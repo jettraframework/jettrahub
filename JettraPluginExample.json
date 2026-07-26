@@ -13,7 +13,7 @@
 "dependency":{
    "groupId":"com.github.avbravo"
 	 "artifactId":"jettraDB"
-	  "version":"-SNAPSHOT"
+	"version":"0.1-SNAPSHOT"
   }
 }
 
