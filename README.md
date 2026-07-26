@@ -13,3 +13,14 @@ Aquí tienes la tabla en formato Markdown con las columnas solicitadas:
 Para registrar un plugin envie un correo a avbravo@gmail.com con el Asunto: Plugin Jettra.
 
 
+Plugin:
+## Repository
+```xḿl
+<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+</repository>
+```
+
+
+
