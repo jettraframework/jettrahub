@@ -1,18 +1,18 @@
 
 {
 "id":1,
-"name":"JettraPluginExample",
+"name":"JettraFluxPluginExample",
 "autor":"Avbravo",
 "email":"avbravo@gmail.com",
 "description":"Plugin de ejemplo",
-"utl":"https://github.com/avbravo/JettraFluxExample.git",
+"utl":"https://github.com/avbravo/JettraFluxPluginExample.git",
 "repository":{
   "id":"jitpack.io",
   "url":"https://jitpack.io"
   },
 "dependency":{
    "groupId":"com.github.avbravo"
-	 "artifactId":"jettraDB"
+	 "artifactId":"JettraFluxPluginExample"
 	"version":"0.1-SNAPSHOT"
   }
 }
