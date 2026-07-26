@@ -5,7 +5,7 @@ Aquí tienes la tabla en formato Markdown con las columnas solicitadas:
 
 | # | Plugin | Descripción | URL | Autor |
 | --- | --- | --- | --- | --- |
-| 1 | JettraFluxExample | Ejemplo de compoenentes JettraFlux.               | [https://github.com/avbravo/JettraFluxExample.git](https://github.com/avbravo/JettraFluxExample.git) | Avbravo     | 
+| 1 | JettraFluxPluginExample | Ejemplo de compoenentes JettraFlux.               | [https://github.com/avbravo/JettraFluxPluginExample.git](https://github.com/avbravo/JettraFluxPluginExamplee.git) | Avbravo     | 
 | 2 |                   |                                                   |                                            |             |        
 | 3 |                   |                                                   |                                            |             |       
 
