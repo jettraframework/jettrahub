@@ -8,3 +8,8 @@ Aquí tienes la tabla en formato Markdown con las columnas solicitadas:
 | 1 | JettraFluxExample | Ejemplo de compoenentes JettraFlux. | [https://ejemplo.com](https://ejemplo.com) | Avbravo | 1.0.0 |
 | 2 |                   |                                                   |                                            |         |       |
 | 3 |                   |                                                   |                                            |         |       |
+
+
+Para registrar un plugin envie un correo a avbravo@gmail.com con el Asunto: Plugin Jettra.
+
+
