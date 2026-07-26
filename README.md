@@ -5,7 +5,10 @@ Aquí tienes la tabla en formato Markdown con las columnas solicitadas:
 
 | # | Plugin | Descripción | URL | Autor | Versión | Dependency |Repository |
 | --- | --- | --- | --- | --- | --- |--- |--- |
-| 1 | JettraFluxExample | Ejemplo de compoenentes JettraFlux.               | [https://ejemplo.com](https://ejemplo.com) | Avbravo     | 1.0.0   | ---| ---|
+| 1 | JettraFluxExample | Ejemplo de compoenentes JettraFlux.               | [https://ejemplo.com](https://ejemplo.com) | Avbravo     | 1.0.0   | ---| 	<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository> |
 | 2 |                   |                                                   |                                            |             |         | ---| ---|
 | 3 |                   |                                                   |                                            |             |         | ---| ---|
 
