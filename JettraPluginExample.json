@@ -5,7 +5,7 @@
 "autor":"Avbravo",
 "email":"avbravo@gmail.com",
 "description":"Plugin de ejemplo",
-"utl":"http://github.com/avbravo/example",
+"utl":"https://github.com/avbravo/JettraFluxExample.git",
 "repository":{
   "id":"jitpack.io",
   "url":"https://jitpack.io"
