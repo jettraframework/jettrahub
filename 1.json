@@ -1,4 +1,4 @@
-```json
+
 {
 "id":1,
 "name":"Example",
@@ -15,11 +15,6 @@
 	 "artifactId":"jettraDB"
 	  "version":"-SNAPSHOT"
   }
+}
 
 
- }
-
-
-
-
-```
